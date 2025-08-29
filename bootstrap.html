@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bootstrap Framework - Portfolio</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/themes/prism-tomorrow.min.css" rel="stylesheet">
+    <link href="style.css" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-primary fixed-top">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="index.html">
+                <i class="fas fa-code"></i> My Portfolio
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="fullstack.html">Full Stack</a></li>
+                    <li class="nav-item"><a class="nav-link" href="html.html">HTML</a></li>
+                    <li class="nav-item"><a class="nav-link" href="css.html">CSS</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="bootstrap.html">Bootstrap</a></li>
+                    <li class="nav-item"><a class="nav-link" href="javascript.html">JavaScript</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-10 mx-auto">
+                    <div class="content-header">
+                        <h1 class="display-4 text-primary mb-3">
+                            <i class="fab fa-bootstrap me-3"></i>Bootstrap Framework
+                        </h1>
+                        <p class="lead">Rapid development with responsive components and utilities</p>
+                    </div>
+
+                    <div class="content-section">
+                        <h2>What is Bootstrap?</h2>
+                        <p>Bootstrap is a powerful front-end framework that provides pre-built CSS and JavaScript components for rapidly building responsive, mobile-first web projects. It includes a grid system, components, and utilities for consistent design.</p>
+
+                        <h2>Bootstrap Grid System Demo</h2>
+                        <div class="demo-section">
+                            <h4>Responsive Grid Layout</h4>
+                            <div class="bootstrap-grid-demo">
+                                <div class="row mb-3">
+                                    <div class="col-md-4">
+                                        <div class="grid-box">col-md-4</div>
+                                    </div>
+                                    <div class="col-md-4">
+                                        <div class="grid-box">col-md-4</div>
+                                    </div>
+                                    <div class="col-md-4">
+                                        <div class="grid-box">col-md-4</div>
+                                    </div>
+                                </div>
+                                
+                                <div class="row mb-3">
+                                    <div class="col-md-6">
+                                        <div class="grid-box">col-md-6</div>
+                                    </div>
+                                    <div class="col-md-6">
+                                        <div class="grid-box">col-md-6</div>
+                                    </div>
+                                </div>
+                                
+                                <div class="row">
+                                    <div class="col-lg-3 col-md-6">
+                                        <div class="grid-box">col-lg-3 col-md-6</div>
+                                    </div>
+                                    <div class="col-lg-3 col-md-6">
+                                        <div class="grid-box">col-lg-3 col-md-6</div>
+                                    </div>
+                                    <div class="col-lg-3 col-md-6">
+                                        <div class="grid-box">col-lg-3 col-md-6</div>
+                                    </div>
+                                    <div class="col-lg-3 col-md-6">
+                                        <div class="grid-box">col-lg-3 col-md-6</div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <h2>Bootstrap Components Demo</h2>
+                        <div class="demo-section">
+                            <h4>Cards Component</h4>
+                            <div class="row">
+                                <div class="col-md-4 mb-4">
+                                    <div class="card h-100">
+                                        <div class="card-header bg-primary text-white">
+                                            <h5 class="card-title mb-0">
+                                                <i class="fas fa-desktop me-2"></i>Web Development
+                                            </h5>
+                                        </div>
+                                        <div class="card-body">
+                                            <p class="card-text">Learn modern web development technologies including HTML5, CSS3, and JavaScript frameworks.</p>
+                                        </div>
+                                        <div class="card-footer">
+                                            <button class="btn btn-primary btn-sm">Learn More</button>
+                                            <button class="btn btn-outline-secondary btn-sm">Details</button>
+                                        </div>
+                                    </div>
+                                </div>
+                                
+                                <div class="col-md-4 mb-4">
+                                    <div class="card h-100">
+                                        <div class="card-header bg-success text-white">
+                                            <h5 class="card-title mb-0">
+                                                <i class="fas fa-mobile-alt me-2"></i>Mobile Design
+                                            </h5>
+                                        </div>
+                                        <div class="card-body">
+                                            <p class="card-text">Create responsive designs that work perfectly on all devices from mobile to desktop.</p>
+                                        </div>
+                                        <div class="card-footer">
+                                            <button class="btn btn-success btn-sm">Learn More</button>
+                                            <button class="btn btn-outline-secondary btn-sm">Details</button>
+                                        </div>
+                                    </div>
+                                </div>
+                                
+                                <div class="col-md-4 mb-4">
+                                    <div class="card h-100">
+                                        <div class="card-header bg-info text-white">
+                                            <h5 class="card-title mb-0">
+                                                <i class="fas fa-database me-2"></i>Backend Integration
+                                            </h5>
+                                        </div>
+                                        <div class="card-body">
+                                            <p class="card-text">Connect your frontend to powerful backend services and databases.</p>
+                                        </div>
+                                        <div class="card-footer">
+                                            <button class="btn btn-info btn-sm">Learn More</button>
+                                            <button class="btn btn-outline-secondary btn-sm">Details</button>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <h4>Alerts and Progress Bars</h4>
+                            <div class="alert alert-primary alert-dismissible fade show" role="alert">
+                                <i class="fas fa-info-circle me-2"></i>
+                                <strong>Bootstrap Alert!</strong> This is a primary alert with dismissible functionality.
+                                <button type="button" class="btn-close" data-bs-dismiss="alert"></button>
+                            </div>
+                            
+                            <div class="alert alert-success" role="alert">
+                                <i class="fas fa-check-circle me-2"></i>
+                                Success! Your form has been submitted successfully.
+                            </div>
+
+                            <div class="mb-3">
+                                <label class="form-label">HTML Skills</label>
+                                <div class="progress mb-2">
+                                    <div class="progress-bar bg-info" style="width: 90%">90%</div>
+                                </div>
+                            </div>
+                            
+                            <div class="mb-3">
+                                <label class="form-label">CSS Skills</label>
+                                <div class="progress mb-2">
+                                    <div class="progress-bar bg-success" style="width: 85%">85%</div>
+                                </div>
+                            </div>
+                            
+                            <div class="mb-4">
+                                <label class="form-label">JavaScript Skills</label>
+                                <div class="progress mb-2">
+                                    <div class="progress-bar bg-warning" style="width: 75%">75%</div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <h2>Interactive Bootstrap Components</h2>
+                        <div class="demo-section">
+                            <h4>Modal, Tabs, and Accordion</h4>
+                            
+                            <!-- Modal Button -->
+                            <button type="button" class="btn btn-primary me-3" data-bs-toggle="modal" data-bs-target="#demoModal">
+                                <i class="fas fa-external-link-alt me-2"></i>Launch Modal
+                            </button>
+                            
+                            <!-- Dropdown -->
+                            <div class="dropdown d-inline-block me-3">
+                                <button class="btn btn-secondary dropdown-toggle" type="button" data-bs-toggle="dropdown">
+                                    <i class="fas fa-caret-down me-2"></i>Dropdown Menu
+                                </button>
+                                <ul class="dropdown-menu">
+                                    <li><a class="dropdown-item" href="#"><i class="fas fa-home me-2"></i>Home</a></li>
+                                    <li><a class="dropdown-item" href="#"><i class="fas fa-user me-2"></i>Profile</a></li>
+                                    <li><hr class="dropdown-divider"></li>
+                                    <li><a class="dropdown-item" href="#"><i class="fas fa-cog me-2"></i>Settings</a></li>
+                                </ul>
+                            </div>
+
+                            <!-- Tabs -->
+                            <div class="mt-4">
+                                <ul class="nav nav-tabs" id="demoTabs" role="tablist">
+                                    <li class="nav-item" role="presentation">
+                                        <button class="nav-link active" id="tab1-tab" data-bs-toggle="tab" data-bs-target="#tab1" type="button" role="tab">
+                                            <i class="fas fa-code me-2"></i>Code
+                                        </button>
+                                    </li>
+                                    <li class="nav-item" role="presentation">
+                                        <button class="nav-link" id="tab2-tab" data-bs-toggle="tab" data-bs-target="#tab2" type="button" role="tab">
+                                            <i class="fas fa-eye me-2"></i>Preview
+                                        </button>
+                                    </li>
+                                    <li class="nav-item" role="presentation">
+                                        <button class="nav-link" id="tab3-tab" data-bs-toggle="tab" data-bs-target="#tab3" type="button" role="tab">
+                                            <i class="fas fa-info me-2"></i>Info
+                                        </button>
+                                    </li>
+                                </ul>
+                                <div class="tab-content border-start border-end border-bottom p-3" id="demoTabsContent">
+                                    <div class="tab-pane fade show active" id="tab1" role="tabpanel">
+                                        <h5>Code Tab</h5>
+                                        <p>This tab contains the source code for the current example. Bootstrap tabs make it easy to organize content into switchable panes.</p>
+                                        <code>&lt;div class="tab-pane"&gt;Content here&lt;/div&gt;</code>
+                                    </div>
+                                    <div class="tab-pane fade" id="tab2" role="tabpanel">
+                                        <h5>Preview Tab</h5>
+                                        <p>This tab shows the live preview of the component. You can switch between different views easily.</p>
+                                        <div class="bg-light p-3 rounded">Preview content would appear here.</div>
+                                    </div>
+                                    <div class="tab-pane fade" id="tab3" role="tabpanel">
+                                        <h5>Information Tab</h5>
+                                        <p>This tab provides additional information about the component, including usage guidelines and best practices.</p>
+                                        <ul>
+                                            <li>Accessible tab navigation</li>
+                                            <li>Keyboard support</li>
+                                            <li>Responsive design</li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Accordion -->
+                            <div class="accordion mt-4" id="demoAccordion">
+                                <div class="accordion-item">
+                                    <h2 class="accordion-header">
+                                        <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#collapseOne">
+                                            <i class="fas fa-question-circle me-2"></i>What is Bootstrap?
+                                        </button>
+                                    </h2>
+                                    <div id="collapseOne" class="accordion-collapse collapse show" data-bs-parent="#demoAccordion">
+                                        <div class="accordion-body">
+                                            Bootstrap is a free and open-source CSS framework that contains HTML, CSS, and JavaScript-based design templates for typography, forms, buttons, navigation, and other interface components.
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="accordion-item">
+                                    <h2 class="accordion-header">
+                                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseTwo">
+                                            <i class="fas fa-mobile-alt me-2"></i>Why use Bootstrap?
+                                        </button>
+                                    </h2>
+                                    <div id="collapseTwo" class="accordion-collapse collapse" data-bs-parent="#demoAccordion">
+                                        <div class="accordion-body">
+                                            Bootstrap speeds up development with its pre-built components, ensures responsive design across all devices, maintains consistency in design, and has excellent browser compatibility.
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <h2>Bootstrap Grid Code</h2>
+                        <div class="code-example">
+                            <pre><code class="language-html">&lt;!-- Bootstrap Grid System --&gt;
+&lt;div class="container"&gt;
+    &lt;div class="row"&gt;
+        &lt;div class="col-md-4"&gt;Column 1&lt;/div&gt;
+        &lt;div class="col-md-4"&gt;Column 2&lt;/div&gt;
+        &lt;div class="col-md-4"&gt;Column 3&lt;/div&gt;
+    &lt;/div&gt;
+    
+    &lt;div class="row"&gt;
+        &lt;div class="col-lg-3 col-md-6"&gt;Responsive Column&lt;/div&gt;
+        &lt;div class="col-lg-3 col-md-6"&gt;Responsive Column&lt;/div&gt;
+        &lt;div class="col-lg-3 col-md-6"&gt;Responsive Column&lt;/div&gt;
+        &lt;div class="col-lg-3 col-md-6"&gt;Responsive Column&lt;/div&gt;
+    &lt;/div&gt;
+&lt;/div&gt;</code></pre>
+                        </div>
+
+                        <h2>Bootstrap Card Code</h2>
+                        <div class="code-example">
+                            <pre><code class="language-html">&lt;!-- Bootstrap Card Component --&gt;
+&lt;div class="card h-100"&gt;
+    &lt;div class="card-header bg-primary text-white"&gt;
+        &lt;h5 class="card-title mb-0"&gt;
+            &lt;i class="fas fa-desktop me-2"&gt;&lt;/i&gt;Card Title
+        &lt;/h5&gt;
+    &lt;/div&gt;
+    &lt;div class="card-body"&gt;
+        &lt;p class="card-text"&gt;Card content goes here...&lt;/p&gt;
+    &lt;/div&gt;
+    &lt;div class="card-footer"&gt;
+        &lt;button class="btn btn-primary btn-sm"&gt;Action&lt;/button&gt;
+    &lt;/div&gt;
+&lt;/div&gt;</code></pre>
+                        </div>
+
+                        <h2>Key Bootstrap Features</h2>
+                        <div class="concept-grid">
+                            <div class="concept-item">
+                                <i class="fas fa-th text-primary"></i>
+                                <h5>Grid System</h5>
+                                <p>12-column responsive grid system for all screen sizes</p>
+                            </div>
+                            
+                            <div class="concept-item">
+                                <i class="fas fa-puzzle-piece text-success"></i>
+                                <h5>Components</h5>
+                                <p>Pre-built UI components like cards, modals, and navigation</p>
+                            </div>
+                            
+                            <div class="concept-item">
+                                <i class="fas fa-mobile-alt text-info"></i>
+                                <h5>Mobile First</h5>
+                                <p>Designed for mobile devices first, then scaled up</p>
+                            </div>
+                            
+                            <div class="concept-item">
+                                <i class="fas fa-tools text-warning"></i>
+                                <h5>Utilities</h5>
+                                <p>Utility classes for spacing, colors, and positioning</p>
+                            </div>
+                        </div>
+
+                        <h2>Bootstrap Advantages</h2>
+                        <ul class="best-practices">
+                            <li><i class="fas fa-check text-success"></i> Rapid prototyping and development</li>
+                            <li><i class="fas fa-check text-success"></i> Consistent design across projects</li>
+                            <li><i class="fas fa-check text-success"></i> Mobile-first responsive design</li>
+                            <li><i class="fas fa-check text-success"></i> Cross-browser compatibility</li>
+                            <li><i class="fas fa-check text-success"></i> Extensive documentation and community</li>
+                            <li><i class="fas fa-check text-success"></i> Customizable with Sass variables</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Modal -->
+    <div class="modal fade" id="demoModal" tabindex="-1">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title">
+                        <i class="fas fa-info-circle me-2"></i>Bootstrap Modal Demo
+                    </h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <p>This is a Bootstrap modal component. It provides a flexible dialog prompt with a series of options.</p>
+                    <div class="alert alert-info">
+                        <i class="fas fa-lightbulb me-2"></i>
+                        Modals are built with HTML, CSS, and JavaScript and can contain any content.
+                    </div>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+                    <button type="button" class="btn btn-primary">Save Changes</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white py-4">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-6">
+                    <p>&copy; 2025 CET138 Full Stack Development Portfolio</p>
+                </div>
+                <div class="col-md-6 text-end">
+                    <p>University of Staffordshire</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/components/prism-core.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/plugins/autoloader/prism-autoloader.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

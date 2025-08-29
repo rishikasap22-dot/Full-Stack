@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Full Stack Development - Portfolio</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <link href="style.css" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-primary fixed-top">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="index.html">
+                <i class="fas fa-code"></i> My Portfolio
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="fullstack.html">Full Stack</a></li>
+                    <li class="nav-item"><a class="nav-link" href="html.html">HTML</a></li>
+                    <li class="nav-item"><a class="nav-link" href="css.html">CSS</a></li>
+                    <li class="nav-item"><a class="nav-link" href="bootstrap.html">Bootstrap</a></li>
+                    <li class="nav-item"><a class="nav-link" href="javascript.html">JavaScript</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-8 mx-auto">
+                    <div class="content-header">
+                        <h1 class="display-4 text-primary mb-3">
+                            <i class="fas fa-layer-group me-3"></i>What is Full Stack Development?
+                        </h1>
+                        <p class="lead">Understanding the complete web development ecosystem</p>
+                    </div>
+
+                    <div class="content-section">
+                        <h2>Definition</h2>
+                        <p>Full Stack Development refers to the development of both front-end (client-side) and back-end (server-side) portions of a web application. A full stack developer is someone who can work on all layers of a web application, from the user interface to the database.</p>
+
+                        <h2>The Full Stack Architecture</h2>
+                        <div class="architecture-diagram">
+                            <div class="stack-layer frontend">
+                                <h4><i class="fas fa-desktop"></i> Frontend (Client-Side)</h4>
+                                <ul>
+                                    <li>HTML - Structure</li>
+                                    <li>CSS - Styling</li>
+                                    <li>JavaScript - Interactivity</li>
+                                    <li>Frameworks: React, Angular, Vue.js</li>
+                                </ul>
+                            </div>
+                            <div class="stack-layer backend">
+                                <h4><i class="fas fa-server"></i> Backend (Server-Side)</h4>
+                                <ul>
+                                    <li>Server Languages: Node.js, Python, PHP</li>
+                                    <li>Frameworks: Express.js, Django, Laravel</li>
+                                    <li>APIs and Web Services</li>
+                                    <li>Server Management</li>
+                                </ul>
+                            </div>
+                            <div class="stack-layer database">
+                                <h4><i class="fas fa-database"></i> Database Layer</h4>
+                                <ul>
+                                    <li>SQL: MySQL, PostgreSQL</li>
+                                    <li>NoSQL: MongoDB, Redis</li>
+                                    <li>Database Design</li>
+                                    <li>Data Management</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <h2>Key Skills of a Full Stack Developer</h2>
+                        <div class="row">
+                            <div class="col-md-6">
+                                <div class="skill-card">
+                                    <i class="fas fa-paint-brush text-primary"></i>
+                                    <h5>Frontend Skills</h5>
+                                    <ul>
+                                        <li>HTML5 & CSS3</li>
+                                        <li>JavaScript (ES6+)</li>
+                                        <li>Responsive Design</li>
+                                        <li>UI/UX Principles</li>
+                                    </ul>
+                                </div>
+                            </div>
+                            <div class="col-md-6">
+                                <div class="skill-card">
+                                    <i class="fas fa-cogs text-success"></i>
+                                    <h5>Backend Skills</h5>
+                                    <ul>
+                                        <li>Server-side Programming</li>
+                                        <li>Database Management</li>
+                                        <li>API Development</li>
+                                        <li>Security Implementation</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+
+                        <h2>Development Process</h2>
+                        <div class="process-timeline">
+                            <div class="timeline-item">
+                                <div class="timeline-marker">1</div>
+                                <div class="timeline-content">
+                                    <h5>Planning & Design</h5>
+                                    <p>Requirements gathering, wireframing, and system architecture design</p>
+                                </div>
+                            </div>
+                            <div class="timeline-item">
+                                <div class="timeline-marker">2</div>
+                                <div class="timeline-content">
+                                    <h5>Frontend Development</h5>
+                                    <p>Creating the user interface with HTML, CSS, and JavaScript</p>
+                                </div>
+                            </div>
+                            <div class="timeline-item">
+                                <div class="timeline-marker">3</div>
+                                <div class="timeline-content">
+                                    <h5>Backend Development</h5>
+                                    <p>Server logic, database design, and API creation</p>
+                                </div>
+                            </div>
+                            <div class="timeline-item">
+                                <div class="timeline-marker">4</div>
+                                <div class="timeline-content">
+                                    <h5>Integration & Testing</h5>
+                                    <p>Connecting frontend and backend, testing functionality</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <h2>Modern Full Stack Technologies</h2>
+                        <div class="tech-stacks">
+                            <div class="tech-stack">
+                                <h5>MEAN Stack</h5>
+                                <p><strong>M</strong>ongoDB, <strong>E</strong>xpress.js, <strong>A</strong>ngular, <strong>N</strong>ode.js</p>
+                            </div>
+                            <div class="tech-stack">
+                                <h5>MERN Stack</h5>
+                                <p><strong>M</strong>ongoDB, <strong>E</strong>xpress.js, <strong>R</strong>eact, <strong>N</strong>ode.js</p>
+                            </div>
+                            <div class="tech-stack">
+                                <h5>LAMP Stack</h5>
+                                <p><strong>L</strong>inux, <strong>A</strong>pache, <strong>M</strong>ySQL, <strong>P</strong>HP</p>
+                            </div>
+                        </div>
+
+                        <h2>Why Full Stack Development?</h2>
+                        <div class="advantages">
+                            <div class="advantage-item">
+                                <i class="fas fa-check-circle text-success"></i>
+                                <div>
+                                    <h5>Versatility</h5>
+                                    <p>Ability to work on different parts of an application</p>
+                                </div>
+                            </div>
+                            <div class="advantage-item">
+                                <i class="fas fa-check-circle text-success"></i>
+                                <div>
+                                    <h5>Cost Effective</h5>
+                                    <p>One developer can handle multiple aspects of development</p>
+                                </div>
+                            </div>
+                            <div class="advantage-item">
+                                <i class="fas fa-check-circle text-success"></i>
+                                <div>
+                                    <h5>Better Understanding</h5>
+                                    <p>Complete view of how applications work en
